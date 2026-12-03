@@ -10,12 +10,16 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DEST = Path("/output/entry.png")
+PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 
 def main():
     text = (HERE / "entry.png.b64").read_text(encoding="ascii").strip()
+    data = base64.b64decode(text)
+    if not data.startswith(PNG_SIGNATURE):
+        raise ValueError("stored image is not a PNG")
     DEST.parent.mkdir(parents=True, exist_ok=True)
-    DEST.write_bytes(base64.b64decode(text))
+    DEST.write_bytes(data)
 
 
 if __name__ == "__main__":
