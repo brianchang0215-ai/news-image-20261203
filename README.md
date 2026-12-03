@@ -1,8 +1,8 @@
 # Thursday 3 December 2026 — The World in One Page
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/Python-3.13-blue.svg)](https://www.python.org/)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun/bounty/news-image-20261203)
+[![make.fun bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![make.fun rank](https://make.fun/badge/news-image-20261203/brianchang0215-ai/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![make.fun reward](https://make.fun/badge/news-image-20261203/brianchang0215-ai/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
 A one-page summary of the world's news of Thursday 3 December 2026:
 41 stories across 8 regions, with a source and a status tag
